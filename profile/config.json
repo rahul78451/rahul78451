@@ -1,0 +1,86 @@
+{
+  "username": "rahul78451",
+  "name": "RAHUL",
+  "role": "Third-year Computer Science student focused on analytics and machine learning",
+  "location": "Ghaziabad, Uttar Pradesh",
+  "about": [
+    {
+      "message": "Building multi-agent AI systems and interactive projects",
+      "date": "Today"
+    },
+    {
+      "message": "Exploring System Design, Agentic AI, Generative AI, Data Science and Advanced DSA",
+      "date": "This week"
+    },
+    {
+      "message": "Strengthening my skills in Python, C++, Web Development, Google Cloud and AWS",
+      "date": "Last month"
+    },
+    {
+      "message": "Started my journey as an Engineering Student and passionate Developer",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    "Python",
+    "Pandas",
+    "NumPy",
+    "Power BI",
+    "Tableau",
+    "scikit-learn",
+    "SQL",
+    "Jupyter",
+    "TensorFlow",
+    "Git",
+    "GitHub",
+    "VS Code"
+  ],
+  "projects": [
+    {
+      "name": "Ecom-Orchestra",
+      "link": "https://github.com/rahul78451/Ecom-Orchestra",
+      "description": "A multi-agent e-commerce assistant powered by Google Gemini and FastAPI, where four AI agents collaborate to analyze reviews, optimize pricing, generate SEO listings and create marketing campaigns.",
+      "language": "Python",
+      "tags": ["AI Agents", "Google Gemini", "FastAPI"]
+    },
+    {
+      "name": "Signal-Stack",
+      "link": "https://github.com/rahul78451/Signal-Stack",
+      "description": "An automated business intelligence platform that monitors market signals, customer insights, competitors and industry trends to generate actionable executive briefings.",
+      "language": "Python",
+      "tags": ["Business Intelligence", "FastAPI", "Automation"]
+    },
+    {
+      "name": "BlueStock-Nifty100",
+      "link": "https://github.com/rahul78451/BlueStock-Nifty100",
+      "description": "A financial intelligence system for India's top 100 listed companies, combining financial data processing, analytics, machine learning and interactive dashboards.",
+      "language": "Python",
+      "tags": ["Financial Analytics", "Django", "Power BI"]
+    },
+    {
+      "name": "NavBharat-API",
+      "link": "https://github.com/rahul78451/NavBharat-API",
+      "description": "A production-grade geographical REST API providing standardized Indian location data across 30 states, 700+ districts and 600,000+ villages.",
+      "language": "TypeScript",
+      "tags": ["REST API", "Node.js", "NeonDB"]
+    }
+  ],
+  "links": [
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/siddharth78451/"
+    },
+    {
+      "name": "GitHub",
+      "url": "https://github.com/rahul78451"
+    },
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/in/rahul-gupta-6293b5326/"
+    },
+    {
+      "name": "Email",
+      "url": "mailto:rahulgupta78451@gmail.com"
+    }
+  ]
+}

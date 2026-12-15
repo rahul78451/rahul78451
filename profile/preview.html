@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>rahul78451 — Profile Cards Preview</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      background: #f6f8fa;
+      color: #24292f;
+      padding: 24px;
+    }
+    .controls {
+      max-width: 896px;
+      margin: 0 auto 20px;
+      display: flex;
+      gap: 12px;
+      align-items: center;
+    }
+    button {
+      padding: 8px 16px;
+      border-radius: 6px;
+      border: 1px solid #d0d7de;
+      background: #ffffff;
+      cursor: pointer;
+      font-weight: 600;
+    }
+    button.active {
+      background: #E1141A;
+      color: #ffffff;
+      border-color: #E1141A;
+    }
+    .readme-frame {
+      max-width: 896px;
+      margin: 0 auto;
+      padding: 32px;
+      border-radius: 8px;
+      border: 1px solid #d0d7de;
+      background: #ffffff;
+      text-align: center;
+    }
+    body.dark {
+      background: #010409;
+      color: #e6edf3;
+    }
+    body.dark .readme-frame {
+      background: #0d1117;
+      border-color: #30363d;
+    }
+    .row {
+      display: flex;
+      justify-content: space-between;
+      gap: 1.5%;
+      margin: 12px 0;
+    }
+    .full { width: 100%; display: block; margin: 12px 0; }
+    .half { width: 49%; }
+    .quarter { width: 23%; }
+    img { display: block; width: 100%; height: auto; }
+  </style>
+</head>
+<body>
+  <div class="controls">
+    <strong>GitHub README Preview (896px)</strong>
+    <button id="btn-light" class="active" onclick="setTheme('light')">Light Mode</button>
+    <button id="btn-dark" onclick="setTheme('dark')">Dark Mode</button>
+  </div>
+  <div class="readme-frame" id="container"></div>
+
+  <script>
+    let currentTheme = 'light';
+    function setTheme(theme) {
+      currentTheme = theme;
+      document.body.className = theme === 'dark' ? 'dark' : '';
+      document.getElementById('btn-light').className = theme === 'light' ? 'active' : '';
+      document.getElementById('btn-dark').className = theme === 'dark' ? 'active' : '';
+      render();
+    }
+    function card(name) {
+      return `cards/${name}-${currentTheme}.svg`;
+    }
+    function render() {
+      document.getElementById('container').innerHTML = `
+        <img class="full" src="${card('header')}" alt="Header" />
+        <img class="full" src="${card('about')}" alt="About" />
+        <img class="full" src="${card('stack')}" alt="Stack" />
+        <div class="row">
+          <div class="half"><img src="${card('stats')}" alt="Stats" /></div>
+          <div class="half"><img src="${card('languages')}" alt="Languages" /></div>
+        </div>
+        <img class="full" src="${card('streak')}" alt="Streak" />
+        <img class="full" src="${card('projects-heading')}" alt="Projects" />
+        <div class="row">
+          <a class="half" href="https://github.com/rahul78451/Ecom-Orchestra"><img src="${card('project-1')}" alt="Ecom-Orchestra" /></a>
+          <a class="half" href="https://github.com/rahul78451/Signal-Stack"><img src="${card('project-2')}" alt="Signal-Stack" /></a>
+        </div>
+        <div class="row">
+          <a class="half" href="https://github.com/rahul78451/BlueStock-Nifty100"><img src="${card('project-3')}" alt="BlueStock-Nifty100" /></a>
+          <a class="half" href="https://github.com/rahul78451/NavBharat-API"><img src="${card('project-4')}" alt="NavBharat-API" /></a>
+        </div>
+        <div class="row">
+          <a class="quarter" href="https://www.instagram.com/siddharth78451/"><img src="${card('link-1')}" alt="Instagram" /></a>
+          <a class="quarter" href="https://github.com/rahul78451"><img src="${card('link-2')}" alt="GitHub" /></a>
+          <a class="quarter" href="https://www.linkedin.com/in/rahul-gupta-6293b5326/"><img src="${card('link-3')}" alt="LinkedIn" /></a>
+          <a class="quarter" href="mailto:rahulgupta78451@gmail.com"><img src="${card('link-4')}" alt="Email" /></a>
+        </div>
+        <img class="full" src="${card('footer')}" alt="Footer" />
+      `;
+    }
+    render();
+  </script>
+</body>
+</html>
