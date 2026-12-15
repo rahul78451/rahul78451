@@ -21,11 +21,7 @@ const rootDir = path.resolve(__dirname, '..');
 const cardsDir = path.join(__dirname, 'cards');
 
 function pictureTag(name, alt, width) {
-  return `<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/${name}-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/${name}-light.svg" />
-  <img alt="${alt}" src="profile/cards/${name}-light.svg" width="${width}" />
-</picture>`;
+  return `<img alt="${alt}" src="profile/cards/${name}-light.svg" width="${width}" />`;
 }
 
 function linkedPicture(href, name, alt, width) {

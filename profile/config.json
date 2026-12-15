@@ -1,23 +1,23 @@
 {
   "username": "rahul78451",
   "name": "RAHUL",
-  "role": "Third-year Computer Science student focused on analytics and machine learning",
-  "location": "Ghaziabad, Uttar Pradesh",
+  "role": "Data Science student who builds analytics and ML projects",
+  "location": "Ghaziabad, India",
   "about": [
     {
-      "message": "Building multi-agent AI systems and interactive projects",
+      "message": "Building multi-agent AI systems and interactive apps",
       "date": "Today"
     },
     {
-      "message": "Exploring System Design, Agentic AI, Generative AI, Data Science and Advanced DSA",
+      "message": "Exploring System Design, Agentic AI, GenAI & DSA",
       "date": "This week"
     },
     {
-      "message": "Strengthening my skills in Python, C++, Web Development, Google Cloud and AWS",
+      "message": "Sharpening Python, C++, Web Dev, GCP and AWS skills",
       "date": "Last month"
     },
     {
-      "message": "Started my journey as an Engineering Student and passionate Developer",
+      "message": "Started my engineering & developer journey",
       "date": "2024"
     }
   ],

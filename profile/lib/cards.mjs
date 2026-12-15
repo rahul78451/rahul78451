@@ -182,19 +182,19 @@ export async function renderHeaderCard(config, themeName, avatarGrid) {
   }
 
   // Right: 5x7 pixel font on contribution-like grid
-  // 5 chars * 5 cols + 4 spaces * 1 col = 29 cols; pad to 33 cols x 9 rows
-  const cols = 33;
+  // 5 chars * 5 cols + 4 spaces * 1 col = 29 cols; pad to 31 cols x 9 rows
+  const cols = 31;
   const rows = 9;
-  const sqSize = 18;
+  const sqSize = 22;
   const sqGap = 4;
-  const sqStep = sqSize + sqGap; // 22px
+  const sqStep = sqSize + sqGap; // 26px -> 31*26 = 806px
   const gridX0 = 440;
-  const gridY0 = 48;
+  const gridY0 = 40;
 
   const activeSet = new Set();
   for (let i = 0; i < name.length; i++) {
     const glyph = getPixelGlyph(name[i]);
-    const colOffset = 2 + i * 6;
+    const colOffset = 1 + i * 6;
     for (let gy = 0; gy < 7; gy++) {
       for (let gx = 0; gx < 5; gx++) {
         if (glyph[gy][gx] === '1') {
@@ -222,13 +222,13 @@ export async function renderHeaderCard(config, themeName, avatarGrid) {
     }
   }
 
-  const roleLines = wrapText(role, 56);
+  const roleLines = wrapText(role, 64);
   let roleSvg = '';
   roleLines.forEach((line, idx) => {
-    roleSvg += `<text x="${gridX0}" y="${282 + idx * 28}" font-size="19" font-weight="700" fill="${t.text}">${esc(line)}</text>`;
+    roleSvg += `<text x="${gridX0}" y="${308 + idx * 28}" font-size="19" font-weight="700" fill="${t.text}">${esc(line)}</text>`;
   });
 
-  const locY = 282 + roleLines.length * 28 + 14;
+  const locY = 308 + roleLines.length * 28 + 14;
   const locSvg = `<text x="${gridX0}" y="${locY}" font-size="15" fill="${t.secondary}">@${esc(config.username)}  ·  ${esc(location)}</text>`;
 
   const styles = `
